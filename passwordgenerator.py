@@ -7,11 +7,17 @@ numbers = '0123456789'
 char = '&@!?'
 
 pick = letters + numbers + char  # source pool, separate variable
-                     # result starts as an empty list
+    
+try:
+      nombre = int(input("Combien voulez-vous de caractères dans le mot de passe ?: "))
+except ValueError:
+      print("Veuillez entrer un nombre valide.")
+        
+                    # result starts as an empty list
 while True:
     password = []
-    nombre=input("Combien voulez-vous de caractères dans le mot de passe ?:")
-    nombre=int(nombre)
+    
+    
     for i in range(nombre):
         password.append(random.choice(pick))  # pick from source, append to result
         
